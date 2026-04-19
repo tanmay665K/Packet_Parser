@@ -5,7 +5,7 @@ devices sharing a common communication bus. Without proper security measures,
 unauthorized devices can access the bus, potentially corrupting data or compromising
 system integrity. Additionally, data corruption during transmission can lead to audio glitches, system failures, or security vulnerabilities.
 
-This project implements a secure audio packet processing system in Verilog RTL,
+This project implements a secure data packet processing system in Verilog RTL,
 synthesized using Cadence Genus and physically implemented using Cadence Innovus.
 The system features a two-stage pipeline: a packet parser that verifies 32-bit audio
 packets using XOR checksum validation and extracts data fields (audio data, device ID,
